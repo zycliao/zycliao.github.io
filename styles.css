@@ -468,9 +468,7 @@ h1, h2, h3 {
 
 /* Bio block */
 .bio {
-  margin-top: 44px;
-  padding-top: 36px;
-  border-top: 1px solid var(--line);
+  margin-top: 40px;
 }
 
 .bio__inner {
@@ -511,7 +509,6 @@ h1, h2, h3 {
    ========================= */
 .page-section {
   padding: var(--section-space) 0;
-  border-top: 1px solid var(--line);
   scroll-margin-top: var(--header-height);
 }
 
@@ -728,8 +725,7 @@ h1, h2, h3 {
    Footer
    ========================= */
 .site-footer {
-  padding: 48px 0 36px;
-  border-top: 1px solid var(--line);
+  padding: 56px 0 36px;
   background: var(--bg);
 }
 

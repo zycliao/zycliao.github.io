@@ -1,325 +1,417 @@
-
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
-    <title>Zhouyingcheng Liao</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="./assets/web_icon.png" rel="icon" type="image/png">
-    <style>
-	@font-face {
-    font-family: 'Nunito Regular';
-    src: url('font/Nunito-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Nunito Bold';
-    src: url('font/Nunito-Bold.ttf') format('truetype');
-    font-weight: bold;
-    font-style: normal;
-}
-
-        body {
-            font-family:'Nunito Regular',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Open Sans','Helvetica Neue',sans-serif;
-            font-size:calc(10px+0.33vw);
-            -webkit-font-smoothing:antialiased;
-            padding:5vh 20vw;
-            color:#121314;
-        }
-        p {
-    font-family: 'Nunito Regular';
-    font-weight: normal; /* Ensuring it picks the correct font-face */
-}
-
-b {
-    font-family: 'Nunito Bold';
-    font-weight: bold; /* Ensuring it picks the correct font-face */
-}
-        a {
-            color:#1367a7;
-            text-decoration:none;
-        }
-        a:hover:after {
-            top:0;
-        }
-        .table-img {
-            width:30%;
-            padding-top:20px;
-            float:left;
-        }
-        .table-content {
-            width:70%;
-            float:left;
-            padding-bottom:20px;
-        }
-        .paper-img {
-            width:30%;
-            float:left;
-        }
-        .icon {
-            width: 1.8rem;
-            height: 1.8rem;
-            margin-right: 0.8rem;
-        }
-        @media screen and (max-device-width:700px) {
-            body {
-                padding:5vh 5vw;
-            }
-            .table-img {
-                width:30%;
-                padding-top:30px;
-            }
-            .table-content {
-                width:70%;
-            }
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zhouyingcheng Liao</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <link href="./assets/web_icon.png" rel="icon" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 
-<body >
-    <div style="display: flex; justify-content: row; width: 100%;">
-        <div class="table-img">
-            <img src="./assets/my_photo.jpg" width="75%" style="max-width: 200px;" alt="Zhouyingcheng Liao">
-        </div>
-        <div class="table-content" style="font-size:1em; line-height: 1">
-            <p style="font-weight:500; font-size:1.8em">Zhouyingcheng Liao (廖周应成)<br></p>
-            <p>Ph.D Student </p>
-            <p>The University of Hong Kong (HKU)</p>
-            <p style="margin-top: 1em"><strong>Email</strong>: zycliao@cs.hku.hk or zycliao@gmail.com</p>
-            <p>
-                <a href="https://scholar.google.com/citations?user=ldtL6LwAAAAJ&hl=en" target="_blank"><img src="./assets/icons/google_scholar.svg" alt="GoogleScholar" class="icon"></a>
-                <a href="https://www.linkedin.com/in/zhouyingcheng-liao-a7525814a/" target="_blank"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" class="icon"></a>
-                <a href="https://github.com/zycliao" target="_blank"><img src="./assets/icons/github.svg" alt="Github" class="icon"></a>
-                <a href="https://www.instagram.com/zycliao/" target="_blank"><img src="./assets/icons/instagram.svg" alt="Instagram" class="icon"></a>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="#home">
+        <span>Zhouyingcheng Liao</span>
+        <span class="brand__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="site-nav--desktop" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a href="#home">About</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#service">Academic Service</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__tools">
+        <a class="nav-cta" href="mailto:zycliao@cs.hku.hk">Contact</a>
+        <button class="icon-button menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav" id="menu-open">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav__panel" role="dialog" aria-modal="true" aria-label="Navigation menu">
+      <div class="mobile-nav__top">
+        <span class="brand">Zhouyingcheng Liao</span>
+        <button class="icon-button" type="button" aria-label="Close menu" id="menu-close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav__links" aria-label="Mobile">
+        <a href="#home">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#service">Academic Service</a>
+      </nav>
+      <a class="mobile-nav__email" href="mailto:zycliao@cs.hku.hk">zycliao@cs.hku.hk</a>
+    </div>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div>
+            <h1 class="hero__title">Zhouyingcheng Liao <em>(廖周应成)</em></h1>
+
+            <div class="hero__meta">
+              <p>Ph.D Student</p>
+              <p>The University of Hong Kong (HKU)</p>
+            </div>
+
+            <p class="hero__email">
+              <strong>Email</strong>:
+              <a href="mailto:zycliao@cs.hku.hk">zycliao@cs.hku.hk</a>
+              or
+              <a href="mailto:zycliao@gmail.com">zycliao@gmail.com</a>
             </p>
+
+            <div class="hero__socials">
+              <a class="icon-button" href="https://scholar.google.com/citations?user=ldtL6LwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" data-tooltip="Google Scholar">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5z" />
+                </svg>
+              </a>
+              <a class="icon-button" href="https://www.linkedin.com/in/zhouyingcheng-liao-a7525814a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tooltip="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+              <a class="icon-button" href="https://github.com/zycliao" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tooltip="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                </svg>
+              </a>
+              <a class="icon-button" href="https://www.instagram.com/zycliao/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-tooltip="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero__portrait">
+            <img src="./assets/my_photo.jpg" alt="Zhouyingcheng Liao" />
+          </figure>
         </div>
+
+        <div class="bio">
+          <div class="bio__inner">
+            <p>😄 I am a Ph.D. student <sup>since Jan. 2023</sup> at the University of Hong Kong, supervised by <a class="inline-link" href="https://hku-cg.github.io/" target="_blank" rel="noopener noreferrer">Taku Komura</a>. I obtained my M.Sc. degree at Saarland University and Max Planck Institute for Informatics (supervisor: <a class="inline-link" href="https://gvdh.mpi-inf.mpg.de/" target="_blank" rel="noopener noreferrer">Marc Habermann</a>) and B.Sc. degree at Shanghai Jiao Tong University.</p>
+
+            <p>I had a few wonderful research internship experiences at different companies and institutes, namely Adobe Research (2021, mentor: <a class="inline-link" href="https://yzhou359.github.io/" target="_blank" rel="noopener noreferrer">Yang Zhou</a>), miHoYo (2020, mentor: <a class="inline-link" href="https://junxnui.github.io/" target="_blank" rel="noopener noreferrer">Jun Xing</a>), MPI-INF (2019, supervisor: <a class="inline-link" href="https://virtualhumans.mpi-inf.mpg.de" target="_blank" rel="noopener noreferrer">Gerard Pons-Moll.</a>)</p>
+
+            <p>My research interests lie in the intersection of computer vision and computer graphics. More specifically, I am interested in modeling and animating digital characters (including the body and the clothes) driven by data. My research goal is to develop algorithms that can free content creators from hard labours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="page-section" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">01 / Research</span>
+          <h2 id="publications-title">Publications</h2>
+        </div>
+
+        <ol class="pub-list">
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/embodmocap.jpg" alt="EmbodMocap teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">CVPR 2026</span>
+              </div>
+              <h3 class="pub-card__title">EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents</h3>
+              <p class="pub-card__authors">Wenjia Wang, Liang Pan, Huaijin Pi, Yuke Lou, Xuqian Ren, Yifan Wu, <b>Zhouyingcheng Liao</b>, Lei Yang, Rishabh Dabral, Christian Theobalt, Taku Komura</p>
+              <p class="pub-card__summary">A portable dual-iPhone pipeline for in-the-wild 4D human-scene reconstruction.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://wenjiawang0312.github.io/projects/embodmocap/" target="_blank" rel="noopener noreferrer">webpage</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2602.23205" target="_blank" rel="noopener noreferrer">paper</a>
+                <a class="pub-link" href="https://github.com/WenjiaWang0312/EmbodMocap" target="_blank" rel="noopener noreferrer">code</a>
+                <a class="pub-link" href="https://huggingface.co/datasets/WenjiaWang/EmbodMocap_release" target="_blank" rel="noopener noreferrer">data</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/sims.png" alt="SIMS teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">ICCV 2025</span>
+              </div>
+              <h3 class="pub-card__title">SIMS: Simulating Stylized Human-Scene Interactions with Retrieval-Augmented Script Generation</h3>
+              <p class="pub-card__authors">Wenjia Wang, Liang Pan, Zhiyang Dou, Jidong Mei, <b>Zhouyingcheng Liao</b>, Yuke Lou, Yifan Wu, Lei Yang, Jingbo Wang, Taku Komura</p>
+              <p class="pub-card__summary">A framework that combines retrieval-augmented script generation with a physics-based control policy to simulate stylized human-scene interactions.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://wenjiawang0312.github.io/projects/sims/" target="_blank" rel="noopener noreferrer">webpage</a>
+                <a class="pub-link" href="https://openaccess.thecvf.com/content/ICCV2025/html/Wang_SIMS_Simulating_Stylized_Human-Scene_Interactions_with_Retrieval-Augmented_Script_Generation_ICCV_2025_paper.html" target="_blank" rel="noopener noreferrer">paper</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2411.19921" target="_blank" rel="noopener noreferrer">arXiv</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/rmd.png" alt="RMD teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">arXiv 2024</span>
+              </div>
+              <h3 class="pub-card__title">RMD: A Simple Baseline for More General Human Motion Generation via Training-free Retrieval-Augmented Motion Diffuse</h3>
+              <p class="pub-card__authors"><b>Zhouyingcheng Liao</b>, Mingyuan Zhang, Wenjia Wang, Lei Yang, Taku Komura</p>
+              <p class="pub-card__summary">A training-free retrieval-augmented system to generate 3D motion from text.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://arxiv.org/abs/2412.04343" target="_blank" rel="noopener noreferrer">paper</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/itt.png" alt="It Takes Two teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">arXiv 2024</span>
+              </div>
+              <h3 class="pub-card__title">It Takes Two: Real-time Co-Speech Two-person's Interaction Generation via Reactive Auto-regressive Diffusion Model</h3>
+              <p class="pub-card__authors">Mingyi Shi, Dafei Qin, Leo Ho, <b>Zhouyingcheng Liao</b>, Yinghao Huang, Junichi Yamagishi, Taku Komura</p>
+              <p class="pub-card__summary">An online system for generating dynamic, interactive motions for two characters from speech audio.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://arxiv.org/abs/2412.02419" target="_blank" rel="noopener noreferrer">paper</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/senc.png" alt="SENC teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">ECCV 2024</span>
+              </div>
+              <h3 class="pub-card__title">SENC: Handling Self-collision in Neural Cloth Simulation</h3>
+              <p class="pub-card__authors"><b>Zhouyingcheng Liao*</b>, Sinan Wang*, Taku Komura</p>
+              <p class="pub-card__summary">A self-supervised neural cloth simulator that effectively addresses cloth self-collision.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://zycliao.github.io/senc" target="_blank" rel="noopener noreferrer">webpage</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2407.12479" target="_blank" rel="noopener noreferrer">paper</a>
+                <a class="pub-link" href="https://github.com/zycliao/senc-codes" target="_blank" rel="noopener noreferrer">code</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/EMDM.gif" alt="EMDM teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">ECCV 2024</span>
+              </div>
+              <h3 class="pub-card__title">EMDM: Efficient Motion Diffusion Model for Fast and High-Quality Motion Generation</h3>
+              <p class="pub-card__authors">Wenyang Zhou, Zhiyang Dou, Zeyu Cao, <b>Zhouyingcheng Liao</b>, Jingbo Wang, Wenjia Wang, Yuan Liu, Taku Komura, Wenping Wang, Lingjie Liu</p>
+              <p class="pub-card__summary">A fast and high-quality human motion generation method, which takes only 0.05s for a sequence of 196 frames.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://frank-zy-dou.github.io/projects/EMDM/index.html" target="_blank" rel="noopener noreferrer">webpage</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2312.02256" target="_blank" rel="noopener noreferrer">paper</a>
+                <a class="pub-link" href="https://youtu.be/1SyCXbnol_g?si=atUuUP4eLbXQjixc" target="_blank" rel="noopener noreferrer">video</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/VINECS.gif" alt="VINECS teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">CVPR 2024</span>
+              </div>
+              <h3 class="pub-card__title">VINECS: Video-based Neural Character Skinning</h3>
+              <p class="pub-card__authors"><b>Zhouyingcheng Liao</b>, Vladislav Golyanik, Marc Habermann, Christian Theobalt</p>
+              <p class="pub-card__summary">The first end-to-end method for generating a dense and rigged 3D character mesh with learned pose-dependent skinning weights solely from multi-view videos.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://arxiv.org/abs/2307.00842" target="_blank" rel="noopener noreferrer">paper</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/sftp.gif" alt="Skeleton-free Pose Transfer teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">ECCV 2022</span>
+              </div>
+              <h3 class="pub-card__title">Skeleton-free Pose Transfer for Stylized 3D Characters</h3>
+              <p class="pub-card__authors"><b>Zhouyingcheng Liao</b>, Jimei Yang, Jun Saito, Gerard Pons-Moll, Yang Zhou</p>
+              <p class="pub-card__summary">The first neural method that achieves automatic pose transfer between any stylized 3D characters, without any rigging, skinning or manual correspondence.</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://zycliao.com/sfpt/" target="_blank" rel="noopener noreferrer">webpage</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2208.00790" target="_blank" rel="noopener noreferrer">paper</a>
+                <a class="pub-link" href="https://github.com/zycliao/skeleton-free-pose-transfer" target="_blank" rel="noopener noreferrer">code</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/tailornet.gif" alt="TailorNet teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">CVPR 2020</span>
+                <span class="venue-tag venue-tag--oral">oral</span>
+              </div>
+              <h3 class="pub-card__title">TailorNet: Predicting Clothing in 3d as a Function of Human Pose, Shape and Garment Style</h3>
+              <p class="pub-card__authors">Chaitanya Patel*, <b>Zhouyingcheng Liao*</b>, Gerard Pons-Moll (*: co-first author)</p>
+              <p class="pub-card__summary">TailorNet is the first neural model which predicts clothing deformation in 3D as a function of three factors: pose, shape and style (garment geometry), while retaining wrinkle detail. We also present a garment animation dataset of 55800 frames generated by physically based simulation</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://virtualhumans.mpi-inf.mpg.de/tailornet/" target="_blank" rel="noopener noreferrer">webpage</a>
+                <a class="pub-link" href="https://arxiv.org/abs/2003.04583" target="_blank" rel="noopener noreferrer">paper</a>
+                <a class="pub-link" href="https://youtu.be/F0O21a_fsBQ" target="_blank" rel="noopener noreferrer">video</a>
+                <a class="pub-link" href="https://github.com/chaitanya100100/TailorNet" target="_blank" rel="noopener noreferrer">code</a>
+                <a class="pub-link" href="https://github.com/zycliao/TailorNet_dataset" target="_blank" rel="noopener noreferrer">data</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/liveface.png" alt="Live Face Verification teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">IJCAI 2018</span>
+              </div>
+              <h3 class="pub-card__title">Live Face Verification with Multiple Instantialized Local Homographic Parameterization.</h3>
+              <p class="pub-card__authors">Chen Lin, <b>Zhouyingcheng Liao</b>, Peng Zhou, Jianguo Hu, Bingbing Ni</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="https://www.ijcai.org/proceedings/2018/0113.pdf" target="_blank" rel="noopener noreferrer">paper</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-card">
+            <div class="pub-card__media">
+              <img src="./assets/publication_teaser/uniface.png" alt="Uniface teaser" loading="lazy" />
+            </div>
+            <div class="pub-card__body">
+              <div class="pub-card__meta">
+                <span class="venue-tag">ICPR 2018</span>
+              </div>
+              <h3 class="pub-card__title">Uniface: A Unified Network for Face Detection and Recognition</h3>
+              <p class="pub-card__authors"><b>Zhouyingcheng Liao</b>, Peng Zhou, Qinlong Wu, Bingbing Ni</p>
+              <div class="pub-card__links">
+                <a class="pub-link" href="./assets/uniface.pdf" target="_blank" rel="noopener noreferrer">paper</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="service" class="page-section" aria-labelledby="service-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">02 / Community</span>
+          <h2 id="service-title">Academic Service</h2>
+        </div>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h3 class="service-card__title">Reviewer</h3>
+            <ul class="service-list">
+              <li>Siggraph Asia 2023, 2024</li>
+              <li>Eurographics 2024</li>
+              <li>CVPR 2023, 2024</li>
+              <li>TVCG</li>
+              <li>Computer &amp; Graphics</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">Teaching Assistant</h3>
+            <ul class="service-list">
+              <li>Data-driven Computer Animation (COMP3360/7508@HKU) Spring 2024</li>
+              <li>Computer Game Design and Programming (COMP3329@HKU) Spring 2024</li>
+              <li>Computer Game Design and Programming (COMP3329@HKU) Spring 2023</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__top">
+        <span class="site-footer__brand">Zhouyingcheng Liao</span>
+        <div class="site-footer__links">
+          <a href="#home">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#service">Academic Service</a>
+          <a href="mailto:zycliao@cs.hku.hk">Email</a>
+        </div>
+      </div>
+      <p class="site-footer__meta">The University of Hong Kong · zycliao@cs.hku.hk</p>
     </div>
+  </footer>
 
-    <div style="font-size:1.15em; line-height: 1.4; margin-bottom: 50px;">
-        <p>😄 I am a Ph.D. student <sup style="font-size:0.8em;">since Jan. 2023</sup> at the University of Hong Kong, supervised by <a href="https://hku-cg.github.io/" target="_blank">Taku Komura</a>. I obtained my M.Sc. degree at Saarland University and Max Planck Institute for Informatics (supervisor: <a href="https://gvdh.mpi-inf.mpg.de/" target="_blank"> Marc Habermann</a>) and B.Sc. degree at Shanghai Jiao Tong University.</p>
-        
-        <p>I had a few wonderful research internship experiences at different companies and institutes, namely Adobe Research (2021, mentor: <a href="https://yzhou359.github.io/" target="_blank"> Yang Zhou</a>), miHoYo (2020, mentor: <a href="https://junxnui.github.io/" target="_blank"> Jun Xing</a>), MPI-INF (2019, supervisor: <a href="https://virtualhumans.mpi-inf.mpg.de" target="_blank"> Gerard Pons-Moll.</a>) </p>
+  <script>
+    (function () {
+      var openBtn = document.getElementById('menu-open');
+      var closeBtn = document.getElementById('menu-close');
+      var drawer = document.getElementById('mobile-nav');
+      if (!openBtn || !closeBtn || !drawer) return;
 
-        <p>My research interests lie in the intersection of computer vision and computer graphics. More specifically, I am interested in modeling and animating digital characters (including the body and the clothes) driven by data. My research goal is to develop algorithms that can free content creators from hard labours.</p>
-    </div>
-    
-<!--     <div style="margin-bottom: 50px;">
-        <h1 id="prospective">🙌For Prospective Student</h1>
-        <div style="font-size:1.15em; line-height: 1.4">
-        <p>Our team is seeking undergraduate/master students interested in human pose estimation, motion control, and Large-Language-Motion-Models (LLMM).
-            We offer opportunities to work on your thesis or join as a Research Assistant. </p>
-        <p>👇 What you can get: <br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅ Cutting-edge research in human-compute graphics. <br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅ Hands-on experience with high-end equipment: advanced mesh scanners and motion capture system. <br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅ Collaborative thesis development or full-time research role. <br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;✅ Recommendation letters for your applications. <br>
-            If you feel interested, just send me an email (zycliao@cs.hku.hk). </p>
-        </div>
-    </div> -->
+      function setOpen(isOpen) {
+        drawer.classList.toggle('is-open', isOpen);
+        drawer.setAttribute('aria-hidden', String(!isOpen));
+        openBtn.setAttribute('aria-expanded', String(isOpen));
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      }
 
-    <div style="margin-bottom: 50px;">
-        <h1 id="publications">📚 Publications</h1>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/embodmocap.jpg" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents</b>
-                <p>Wenjia Wang, Liang Pan, Huaijin Pi, Yuke Lou, Xuqian Ren, Yifan Wu, <b>Zhouyingcheng Liao</b>, Lei Yang, Rishabh Dabral, Christian Theobalt, Taku Komura</p>
-                <p><b>CVPR 2026</b></p>
-                <p>[<a href="https://wenjiawang0312.github.io/projects/embodmocap/" target="_blank">webpage</a>]
-                    [<a href="https://arxiv.org/abs/2602.23205" target="_blank">paper</a>]
-                    [<a href="https://github.com/WenjiaWang0312/EmbodMocap" target="_blank">code</a>]
-                    [<a href="https://huggingface.co/datasets/WenjiaWang/EmbodMocap_release" target="_blank">data</a>]
-                    </p>
-                <p>A portable dual-iPhone pipeline for in-the-wild 4D human-scene reconstruction.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/sims.png" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">SIMS: Simulating Stylized Human-Scene Interactions with Retrieval-Augmented Script Generation</b>
-                <p>Wenjia Wang, Liang Pan, Zhiyang Dou, Jidong Mei, <b>Zhouyingcheng Liao</b>, Yuke Lou, Yifan Wu, Lei Yang, Jingbo Wang, Taku Komura</p>
-                <p><b>ICCV 2025</b></p>
-                <p>[<a href="https://wenjiawang0312.github.io/projects/sims/" target="_blank">webpage</a>]
-                    [<a href="https://openaccess.thecvf.com/content/ICCV2025/html/Wang_SIMS_Simulating_Stylized_Human-Scene_Interactions_with_Retrieval-Augmented_Script_Generation_ICCV_2025_paper.html" target="_blank">paper</a>]
-                    [<a href="https://arxiv.org/abs/2411.19921" target="_blank">arXiv</a>]
-                    </p>
-                <p>A framework that combines retrieval-augmented script generation with a physics-based control policy to simulate stylized human-scene interactions.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-	    <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/rmd.png" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">RMD: A Simple Baseline for More General Human Motion Generation via Training-free Retrieval-Augmented Motion Diffuse</b>
-                <p><b>Zhouyingcheng Liao</b>, Mingyuan Zhang, Wenjia Wang, Lei Yang, Taku Komura</p>
-                <p><b>arXiv 2024</b></p>
-                <p>[<a href="https://arxiv.org/abs/2412.04343" target="_blank">paper</a>]
-                    </p>
-                <p>A training-free retrieval-augmented system to generate 3D motion from text.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-	    <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/itt.png" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">It Takes Two: Real-time Co-Speech Two-person's Interaction Generation via Reactive Auto-regressive Diffusion Model</b>
-                <p>Mingyi Shi, Dafei Qin, Leo Ho, <b>Zhouyingcheng Liao</b>, Yinghao Huang, Junichi Yamagishi, Taku Komura</p>
-                <p><b>arXiv 2024</b></p>
-                <p>[<a href="https://arxiv.org/abs/2412.02419" target="_blank">paper</a>]
-                    </p>
-                <p>An online system for generating dynamic, interactive motions for two characters from speech audio.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-		
-		<div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/senc.png" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">SENC: Handling Self-collision in Neural Cloth Simulation</b>
-                <p><b>Zhouyingcheng Liao*</b>, Sinan Wang*, Taku Komura</p>
-                <p><b>ECCV 2024</b></p>
-				<p>[<a href="https://zycliao.github.io/senc" target="_blank">webpage</a>]
-                [<a href="https://arxiv.org/abs/2407.12479" target="_blank">paper</a>]
-				[<a href="https://github.com/zycliao/senc-codes" target="_blank">code</a>]
-                    
-                    </p>
-				
-                <p>A self-supervised neural cloth simulator that effectively addresses cloth self-collision.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/EMDM.gif" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">EMDM: Efficient Motion Diffusion Model for Fast and High-Quality Motion Generation</b>
-                <p>Wenyang Zhou, Zhiyang Dou, Zeyu Cao, <b>Zhouyingcheng Liao</b>, Jingbo Wang, Wenjia Wang, Yuan Liu, Taku Komura, Wenping Wang, Lingjie Liu</p>
-                <p><b>ECCV 2024</b></p>
-                <p>[<a href="https://frank-zy-dou.github.io/projects/EMDM/index.html" target="_blank">webpage</a>]
-                    [<a href="https://arxiv.org/abs/2312.02256" target="_blank">paper</a>]
-                    [<a href="https://youtu.be/1SyCXbnol_g?si=atUuUP4eLbXQjixc" target="_blank">video</a>]
-                    </p>
-                <p>A fast and high-quality human motion generation method, which takes only 0.05s for a sequence of 196 frames.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/VINECS.gif" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">VINECS: Video-based Neural Character Skinning</b>
-                <p><b>Zhouyingcheng Liao</b>, Vladislav Golyanik, Marc Habermann, Christian Theobalt</p>
-                <p><b>CVPR 2024</b></p>
-                <p>[<a href="https://arxiv.org/abs/2307.00842" target="_blank">paper</a>]
-                    </p>
-                <p>The first end-to-end method for generating a dense and rigged 3D character mesh with learned pose-dependent skinning weights solely from multi-view videos.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/sftp.gif" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">Skeleton-free Pose Transfer for Stylized 3D Characters</b>
-                <p><b>Zhouyingcheng Liao</b>, Jimei Yang, Jun Saito, Gerard Pons-Moll, Yang Zhou</p>
-                <p><b>ECCV 2022</b></p>
-                <p>[<a href="https://zycliao.com/sfpt/" target="_blank">webpage</a>]
-                    [<a href="https://arxiv.org/abs/2208.00790" target="_blank">paper</a>]
-                    [<a href="https://github.com/zycliao/skeleton-free-pose-transfer" target="_blank">code</a>]
-                    </p>
-                <p>The first neural method that achieves automatic pose transfer between any stylized 3D characters, without any rigging, skinning or manual correspondence.</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/tailornet.gif" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">TailorNet: Predicting Clothing in 3d as a Function of Human Pose, Shape and Garment Style</b>
-                <p>Chaitanya Patel*, <b>Zhouyingcheng Liao*</b>, Gerard Pons-Moll (*: co-first author)</p>
-                <p><b>CVPR 2020 <span style="color:red">oral</span></b></p>
-                <p>[<a href="https://virtualhumans.mpi-inf.mpg.de/tailornet/" target="_blank">webpage</a>]
-                    [<a href="https://arxiv.org/abs/2003.04583" target="_blank">paper</a>]
-                    [<a href="https://youtu.be/F0O21a_fsBQ" target="_blank">video</a>]
-                    [<a href="https://github.com/chaitanya100100/TailorNet" target="_blank">code</a>]
-                    [<a href="https://github.com/zycliao/TailorNet_dataset" target="_blank">data</a>]
-                    </p>
-                <p>TailorNet is the first neural model which predicts clothing deformation in 3D as a function of three factors: pose, shape and style (garment geometry), while retaining wrinkle detail. We also present a garment animation dataset of 55800 frames generated by physically based simulation </p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/liveface.png" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">Live Face Verification with Multiple Instantialized Local Homographic Parameterization.</b>
-                <p>Chen Lin, <b>Zhouyingcheng Liao</b>, Peng Zhou, Jianguo Hu, Bingbing Ni</p>
-                <p><b>IJCAI 2018</b></p>
-                <p>[<a href="https://www.ijcai.org/proceedings/2018/0113.pdf" target="_blank">paper</a>]</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-        <div style="font-size:1em; line-height: 1;">
-            <div class="paper-img">
-                <img src="./assets/publication_teaser/uniface.png" width="80%">
-            </div>
-            <div class="table-content">
-                <b style="font-size:1.2em;">Uniface: A Unified Network for Face Detection and Recognition</b>
-                <p><b>Zhouyingcheng Liao</b>, Peng Zhou, Qinlong Wu, Bingbing Ni</p>
-                <p><b>ICPR 2018</b></p>
-                <p>[<a href="./assets/uniface.pdf" target="_blank">paper</a>]</p>
-            </div>
-            <div style="clear: both;"></div>
-        </div>
-
-    </div>
-
-
-    <div>
-        <h1>🎓 Academic Service</h1>
-        <div style="font-size:1.15em;">
-            <h3>Reviewer</h3>
-			<p>Siggraph Asia 2023, 2024</p>
-            <p>Eurographics 2024</p>
-            <p>CVPR 2023, 2024</p>
-            <p>TVCG</p>
-            <p>Computer & Graphics</p>
-            <h3>Teaching Assistant</h3>
-            <p>Data-driven Computer Animation (COMP3360/7508@HKU) Spring 2024</p>
-            <p>Computer Game Design and Programming (COMP3329@HKU) Spring 2024</p>
-            <p>Computer Game Design and Programming (COMP3329@HKU) Spring 2023</p>
-        </div>
-    </div>
+      openBtn.addEventListener('click', function () { setOpen(true); });
+      closeBtn.addEventListener('click', function () { setOpen(false); });
+      drawer.addEventListener('click', function (e) {
+        if (e.target === drawer) setOpen(false);
+      });
+      drawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () { setOpen(false); });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && drawer.classList.contains('is-open')) setOpen(false);
+      });
+    })();
+  </script>
 </body>
 
 </html>
